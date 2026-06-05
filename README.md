@@ -16,12 +16,12 @@ This project was created as part of my Blue Team and cybersecurity learning jour
 
 ## 🔍 Features
 
-- Log parsing and processing
-- Authentication failure detection
-- Brute-force attack identification
-- Suspicious pattern analysis
-- Findings generation for investigations
-- Security event reporting
+- Log parsing
+- Failed login detection
+- IP extraction
+- Brute force detection
+- Severity classification
+- Automated findings generation
 
 ---
 
